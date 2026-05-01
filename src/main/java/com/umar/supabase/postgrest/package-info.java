@@ -1,6 +1,5 @@
 /**
- * Contains the Postgrest query builder logic for interacting with Supabase database.
+ * Provides query builder logic for interacting with Supabase PostgREST API.
+ * Enables CRUD operations and advanced queries on Supabase tables.
  */
 package com.umar.supabase.postgrest;
-
-// Placeholder for Postgrest query builder logic
